@@ -57,7 +57,7 @@ The training code was developed and tested with PyTorch 2.5–2.7 on CUDA (e.g.,
 ...
 ```
 
-The pipeline consumes clusters in JSON form (`{"index": ..., "data": <original>, "noisy_copies": [...]}`) from directory paths (e.g., `.../shaoqi_dataset/clusters_Srinivasavaradhan_20`). Training uses Illumina/Nanopore cluster directories (`clusters_BinnedNanoporeFirstFlowcell_*`, `clusters_Synthetic_Nanopore_*`, `clusters_Synthetic_Illumina_*`); validation uses `clusters_BinnedPilotNanopore_*` and `clusters_BinnedtestIllumina_*`.
+The pipeline consumes clusters in JSON form (`{"index": ..., "data": <original>, "noisy_copies": [...]}`) from directory paths. 
 
 ## Quick Start
 
