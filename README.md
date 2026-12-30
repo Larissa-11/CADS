@@ -400,7 +400,3 @@ For questions regarding the implementation, experimental settings, or datasets, 
 **Yanfen Zheng**
 
 E-mail: [zhengyanfen95@gmail.com](mailto:zhengyanfen95@gmail.com)
-
-**Corresponding Author: Qiang Zhang**
-
-E-mail: [zhangq@dlut.edu.cn](mailto:zhangq@dlut.edu.cn)
